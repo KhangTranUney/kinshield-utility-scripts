@@ -78,8 +78,6 @@ File `ferrous-tine` được dùng bởi `get_pubsub_resources.py`. Các file c�
 Firebase Remote Config dùng file riêng theo môi trường:
 
 ```text
-remote-config/credentials/service-account-pyffe-nonprod.json
-remote-config/credentials/service-account-pyffe-prod.json
 remote-config/credentials/service-account-kinshield-non-prod.json
 remote-config/credentials/service-account-kinshield-prod.json
 remote-config/credentials/service-account-shieldnet360-non-prod.json
@@ -139,6 +137,14 @@ Xem `google-billing/billing_setup_guideline.md` để biết các script và bư
 
 ```sh
 python3 remote-config/sync_remote_config.py
+```
+
+KinShield và ShieldNet 360 dùng template JSON xuất từ Firebase Console. Sync JSON thay nội dung local bằng template trên Firebase sau khi xem trước và xác nhận. Publish JSON áp dụng toàn bộ template local (bao gồm conditions và parameter groups), vì vậy các mục chỉ có trên Firebase sẽ bị xóa; metadata version được bỏ qua. Project ID được lấy từ service account.
+
+Publish Remote Config sau khi xem trước, Firebase kiểm tra và người dùng xác nhận:
+
+```sh
+python3 remote-config/publish_remote_config.py
 ```
 
 ### 4.5 GitHub và release branches

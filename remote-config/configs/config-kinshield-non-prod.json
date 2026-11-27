@@ -1,0 +1,146 @@
+{
+  "parameters": {
+    "settings_about_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/?utm_source=inapp"
+      },
+      "description": "URL of the about page.",
+      "valueType": "STRING"
+    },
+    "settings_faq_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/?utm_source=inapp#faq"
+      },
+      "description": "URL of the frequently asked questions page.",
+      "valueType": "STRING"
+    },
+    "settings_privacy_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
+      },
+      "description": "URL of the privacy policy page.",
+      "valueType": "STRING"
+    },
+    "app_share_url": {
+      "defaultValue": {
+        "value": "https://app.getkinshield.com/"
+      },
+      "description": "App sharing URL and base URL for pairing links.",
+      "valueType": "STRING"
+    },
+    "companion_qr_image": {
+      "defaultValue": {
+        "value": "https://content.getkinshield.com/app/qr-invitation.jpg"
+      },
+      "description": "URL of the QR code image for the companion app.",
+      "valueType": "STRING"
+    },
+    "settings_tos_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/tos?utm_source=inapp"
+      },
+      "description": "URL of the T&C page in Scam Check.",
+      "valueType": "STRING"
+    },
+    "playstore_link": {
+      "defaultValue": {
+        "value": "market://details?id=com.kinshield"
+      },
+      "description": "Android app store link",
+      "valueType": "STRING"
+    },
+    "notif_token_update": {
+      "defaultValue": {
+        "value": "604800"
+      },
+      "description": "Interval for updating the notification token, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "leave_countdown_seconds": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Countdown before leaving the family, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "appstore_link": {
+      "defaultValue": {
+        "value": "https://itunes.apple.com/app/id000000000000?action=write-review"
+      },
+      "description": "iOS app store link",
+      "valueType": "STRING"
+    },
+    "input_lang_threshold_low": {
+      "defaultValue": {
+        "value": "0.1"
+      },
+      "description": "Low confidence threshold for input language detection.",
+      "valueType": "NUMBER"
+    },
+    "notif_permission_max": {
+      "defaultValue": {
+        "value": "3"
+      },
+      "description": "Maximum number of notification permission prompts.",
+      "valueType": "NUMBER"
+    },
+    "notif_permission_interval": {
+      "defaultValue": {
+        "value": "604800"
+      },
+      "description": "Interval between notification permission prompts, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "settings_message_app": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Show or hide the message app feature",
+      "valueType": "BOOLEAN"
+    },
+    "timeout_domain_check": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Domain check timeout, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "input_lang_threshold_high": {
+      "defaultValue": {
+        "value": "0.6"
+      },
+      "description": "High confidence threshold for input language detection.",
+      "valueType": "NUMBER"
+    },
+    "paywall_onboarding": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Whether to show the paywall when entering the home screen.",
+      "valueType": "BOOLEAN"
+    },
+    "safari_extension_setup_url": {
+      "defaultValue": {
+        "value": "https://safari-extension-setup-208492520960.us-west1.run.app"
+      },
+      "description": "URL of the Safari extension setup instructions.",
+      "valueType": "STRING"
+    },
+    "floating_button_hide_duration": {
+      "defaultValue": {
+        "value": "3600"
+      },
+      "description": "Time before the floating button is automatically hidden.",
+      "valueType": "NUMBER"
+    }
+  },
+  "version": {
+    "versionNumber": "58",
+    "updateTime": "2026-11-27T04:05:08.788662Z",
+    "updateUser": {
+      "email": "safenest.mobile@uney.com"
+    },
+    "updateOrigin": "CONSOLE",
+    "updateType": "INCREMENTAL_UPDATE"
+  }
+}

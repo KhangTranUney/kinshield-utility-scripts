@@ -10,45 +10,30 @@ from helper._interactive_input import read_input
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECTS = {
     "1": (
-        "Pyffe",
-        {
-            "1": (
-                "non-prod",
-                SCRIPT_DIR / "configs" / "config-pyffe-nonprod.yml",
-                SCRIPT_DIR / "credentials" / "service-account-pyffe-nonprod.json",
-            ),            "2": (
-                "prod",
-                SCRIPT_DIR / "configs" / "config-pyffe-prod.yml",
-                SCRIPT_DIR / "credentials" / "service-account-pyffe-prod.json",
-            ),
-
-        },
-    ),
-    "2": (
         "KinShield",
         {
             "1": (
                 "non-prod",
-                SCRIPT_DIR / "configs" / "config-kinshield-nonprod.yml",
+                SCRIPT_DIR / "configs" / "config-kinshield-non-prod.json",
                 SCRIPT_DIR / "credentials" / "service-account-kinshield-non-prod.json",
             ),            "2": (
                 "prod",
-                SCRIPT_DIR / "configs" / "config-kinshield-prod.yml",
+                SCRIPT_DIR / "configs" / "config-kinshield-prod.json",
                 SCRIPT_DIR / "credentials" / "service-account-kinshield-prod.json",
             ),
 
         },
     ),
-    "3": (
+    "2": (
         "ShieldNet 360",
         {
             "1": (
                 "non-prod",
-                SCRIPT_DIR / "configs" / "config-shieldnet360-nonprod.yml",
+                SCRIPT_DIR / "configs" / "config-shieldnet360-non-prod.json",
                 SCRIPT_DIR / "credentials" / "service-account-shieldnet360-non-prod.json",
             ),            "2": (
                 "prod",
-                SCRIPT_DIR / "configs" / "config-shieldnet360-prod.yml",
+                SCRIPT_DIR / "configs" / "config-shieldnet360-prod.json",
                 SCRIPT_DIR / "credentials" / "service-account-shieldnet360-prod.json",
             ),
 
@@ -63,16 +48,15 @@ class ConfigError(ValueError):
 
 def choose_environment() -> tuple[str, Path, Path]:
     print("Choose the Firebase project:")
-    print("  1. Pyffe")
-    print("  2. KinShield")
-    print("  3. ShieldNet 360")
+    print("  1. KinShield")
+    print("  2. ShieldNet 360")
     try:
-        project_choice = read_input("Enter 1, 2 or 3: ").strip()
+        project_choice = read_input("Enter 1 or 2: ").strip()
     except EOFError as exc:
         raise ConfigError("No Firebase project was selected.") from exc
     project = PROJECTS.get(project_choice)
     if project is None:
-        raise ConfigError("Invalid project. Choose 1 for Pyffe, 2 for KinShield or 3 for ShieldNet 360.")
+        raise ConfigError("Invalid project. Choose 1 for KinShield or 2 for ShieldNet 360.")
 
     project_name, environments = project
     print("Choose the Firebase environment:")
