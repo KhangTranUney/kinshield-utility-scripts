@@ -21,34 +21,6 @@
       "description": "URL of the privacy policy page.",
       "valueType": "STRING"
     },
-    "app_share_url": {
-      "defaultValue": {
-        "value": "https://app.getkinshield.com/"
-      },
-      "description": "App sharing URL and base URL for pairing links.",
-      "valueType": "STRING"
-    },
-    "companion_qr_image": {
-      "defaultValue": {
-        "value": "https://content.getkinshield.com/app/qr-invitation.jpg"
-      },
-      "description": "URL of the QR code image for the companion app.",
-      "valueType": "STRING"
-    },
-    "settings_tos_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/tos?utm_source=inapp"
-      },
-      "description": "URL of the T&C page in Scam Check.",
-      "valueType": "STRING"
-    },
-    "playstore_link": {
-      "defaultValue": {
-        "value": "market://details?id=com.kinshield"
-      },
-      "description": "Android app store link",
-      "valueType": "STRING"
-    },
     "notif_token_update": {
       "defaultValue": {
         "value": "604800"
@@ -63,11 +35,18 @@
       "description": "Countdown before leaving the family, in seconds.",
       "valueType": "NUMBER"
     },
-    "appstore_link": {
+    "app_share_url": {
       "defaultValue": {
-        "value": "https://itunes.apple.com/app/id000000000000?action=write-review"
+        "value": "https://invite.getkinshield.com/"
       },
-      "description": "iOS app store link",
+      "description": "App sharing URL and base URL for pairing links.",
+      "valueType": "STRING"
+    },
+    "companion_qr_image": {
+      "defaultValue": {
+        "value": "https://content.getkinshield.com/app/qr-invitation.jpg"
+      },
+      "description": "URL of the QR code image for the companion app.",
       "valueType": "STRING"
     },
     "input_lang_threshold_low": {
@@ -90,6 +69,13 @@
       },
       "description": "Interval between notification permission prompts, in seconds.",
       "valueType": "NUMBER"
+    },
+    "settings_tos_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/tos?utm_source=inapp"
+      },
+      "description": "URL of the T&C page in Scam Check.",
+      "valueType": "STRING"
     },
     "settings_message_app": {
       "defaultValue": {
@@ -135,8 +121,8 @@
     }
   },
   "version": {
-    "versionNumber": "58",
-    "updateTime": "2026-11-27T04:05:08.788662Z",
+    "versionNumber": "59",
+    "updateTime": "2026-11-27T04:34:20.077673Z",
     "updateUser": {
       "email": "safenest.mobile@uney.com"
     },

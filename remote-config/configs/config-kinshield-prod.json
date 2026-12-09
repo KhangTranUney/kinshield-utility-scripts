@@ -7,48 +7,6 @@
       "description": "URL of the QR code image for the companion app.",
       "valueType": "STRING"
     },
-    "settings_privacy_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
-      },
-      "description": "URL of the privacy policy page.",
-      "valueType": "STRING"
-    },
-    "settings_about_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/?utm_source=inapp"
-      },
-      "description": "URL of the about page.",
-      "valueType": "STRING"
-    },
-    "settings_faq_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/?utm_source=inapp#faq"
-      },
-      "description": "URL of the frequently asked questions page.",
-      "valueType": "STRING"
-    },
-    "app_share_url": {
-      "defaultValue": {
-        "value": "https://app.getkinshield.com/"
-      },
-      "description": "App sharing URL and base URL for pairing links.",
-      "valueType": "STRING"
-    },
-    "settings_tos_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/tos?utm_source=inapp"
-      },
-      "description": "URL of the T&C page in Scam Check.",
-      "valueType": "STRING"
-    },
-    "playstore_link": {
-      "defaultValue": {
-        "value": "market://details?id=com.kinshield"
-      },
-      "description": "Android app store link",
-      "valueType": "STRING"
-    },
     "floating_button_hide_duration": {
       "defaultValue": {
         "value": "3600"
@@ -56,11 +14,11 @@
       "description": "Time before the floating button is automatically hidden.",
       "valueType": "NUMBER"
     },
-    "appstore_link": {
+    "settings_privacy_url": {
       "defaultValue": {
-        "value": "https://itunes.apple.com/app/id000000000000?action=write-review"
+        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
       },
-      "description": "iOS app store link",
+      "description": "URL of the privacy policy page.",
       "valueType": "STRING"
     },
     "notif_permission_max": {
@@ -132,11 +90,39 @@
       },
       "description": "Interval for updating the notification token, in seconds.",
       "valueType": "NUMBER"
+    },
+    "settings_about_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/?utm_source=inapp"
+      },
+      "description": "URL of the about page.",
+      "valueType": "STRING"
+    },
+    "settings_faq_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/?utm_source=inapp#faq"
+      },
+      "description": "URL of the frequently asked questions page.",
+      "valueType": "STRING"
+    },
+    "app_share_url": {
+      "defaultValue": {
+        "value": "https://invite.getkinshield.com/"
+      },
+      "description": "App sharing URL and base URL for pairing links.",
+      "valueType": "STRING"
+    },
+    "settings_tos_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/tos?utm_source=inapp"
+      },
+      "description": "URL of the T&C page in Scam Check.",
+      "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "29",
-    "updateTime": "2026-11-27T04:10:12.692178Z",
+    "versionNumber": "30",
+    "updateTime": "2026-11-27T04:34:46.825353Z",
     "updateUser": {
       "email": "safenest.mobile@uney.com"
     },
