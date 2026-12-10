@@ -1,0 +1,13 @@
+# Replace the example sprint, date and tickets before running.
+sprint: 12
+date: 2026-12-10
+tickets:
+  - https://aottws.atlassian.net/browse/SAF-10648
+  - https://aottws.atlassian.net/browse/SAF-10290
+  - https://aottws.atlassian.net/browse/SAF-10575
+  - https://aottws.atlassian.net/browse/SAF-10606
+  - https://aottws.atlassian.net/browse/SAF-10596
+  - https://aottws.atlassian.net/browse/SAF-10594, https://aottws.atlassian.net/browse/SAF-10597
+  - https://aottws.atlassian.net/browse/SAF-10627, https://aottws.atlassian.net/browse/SAF-10615, https://aottws.atlassian.net/browse/SAF-10614, https://aottws.atlassian.net/browse/SAF-10617, https://aottws.atlassian.net/browse/SAF-10619, https://aottws.atlassian.net/browse/SAF-10620
+  - https://aottws.atlassian.net/browse/SAF-10607
+  - https://aottws.atlassian.net/browse/SAF-10611
