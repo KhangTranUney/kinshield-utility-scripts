@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create or fill the Android section of the Pyffe weekly Confluence page."""
+"""Create or fill the Android section of the KinShield weekly Confluence page."""
 
 import argparse
 from datetime import datetime, time, timedelta

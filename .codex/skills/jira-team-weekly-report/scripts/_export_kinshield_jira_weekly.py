@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect Jira data for a team-wide report for the previous calendar week.
 
-Run: python3 .codex/skills/jira-team-weekly-report/scripts/_export_pyffe_jira_weekly.py [-o report.json]
+Run: python3 .codex/skills/jira-team-weekly-report/scripts/_export_kinshield_jira_weekly.py [-o report.json]
 Dates use the local machine; JQL date boundaries use the Jira account time zone.
 """
 
@@ -155,7 +155,7 @@ def main():
             tz = ZoneInfo(me["timeZone"])
             issues = collect(session, base_url, start, end, tz)
             # The weekly search misses open issues without recent updates. Restrict
-            # additional candidates to the Pyffe project and the configured assignees.
+            # additional candidates to the KinShield project and the configured assignees.
             fields_metadata = request_json(session, "GET", f"{base_url}/rest/api/3/field")
             start_fields = [field["id"] for field in fields_metadata if field.get("name", "").casefold() == "start date"]
             plan_jql = JQL[:JQL.index("AND updated")] + "AND project = SAF AND statusCategory != Done ORDER BY priority DESC, key ASC"
