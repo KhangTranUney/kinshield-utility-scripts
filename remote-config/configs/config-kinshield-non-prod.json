@@ -118,15 +118,22 @@
       },
       "description": "Time before the floating button is automatically hidden.",
       "valueType": "NUMBER"
+    },
+    "webprotect_pause_minutes": {
+      "defaultValue": {
+        "value": "[1, 3]"
+      },
+      "description": "Duration for which WebProtect is paused, in minutes.",
+      "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "59",
-    "updateTime": "2026-11-27T04:34:20.077673Z",
+    "versionNumber": "61",
+    "updateTime": "2026-12-16T08:30:27.000822Z",
     "updateUser": {
-      "email": "safenest.mobile@uney.com"
+      "email": "firebase-adminsdk-fbsvc@kinshield-non-prod.iam.gserviceaccount.com"
     },
-    "updateOrigin": "CONSOLE",
+    "updateOrigin": "REST_API",
     "updateType": "INCREMENTAL_UPDATE"
   }
 }

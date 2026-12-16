@@ -118,15 +118,22 @@
       },
       "description": "URL of the T&C page in Scam Check.",
       "valueType": "STRING"
+    },
+    "webprotect_pause_minutes": {
+      "defaultValue": {
+        "value": "[15, 60]"
+      },
+      "description": "Duration for which WebProtect is paused, in minutes.",
+      "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "30",
-    "updateTime": "2026-11-27T04:34:46.825353Z",
+    "versionNumber": "32",
+    "updateTime": "2026-12-16T08:30:39.798291Z",
     "updateUser": {
-      "email": "safenest.mobile@uney.com"
+      "email": "firebase-adminsdk-fbsvc@kinshield-prod.iam.gserviceaccount.com"
     },
-    "updateOrigin": "CONSOLE",
+    "updateOrigin": "REST_API",
     "updateType": "INCREMENTAL_UPDATE"
   }
 }
