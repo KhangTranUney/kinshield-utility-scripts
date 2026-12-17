@@ -125,11 +125,18 @@
       },
       "description": "Duration for which WebProtect is paused, in minutes.",
       "valueType": "STRING"
+    },
+    "webprotect_off_notify_minutes": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Time before the WebProtect off notification is shown, in minutes.",
+      "valueType": "NUMBER"
     }
   },
   "version": {
-    "versionNumber": "32",
-    "updateTime": "2026-12-16T08:30:39.798291Z",
+    "versionNumber": "33",
+    "updateTime": "2026-12-17T06:26:50.069624Z",
     "updateUser": {
       "email": "firebase-adminsdk-fbsvc@kinshield-prod.iam.gserviceaccount.com"
     },
