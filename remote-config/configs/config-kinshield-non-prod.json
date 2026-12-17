@@ -1,5 +1,12 @@
 {
   "parameters": {
+    "maintenance_time": {
+      "defaultValue": {
+        "value": "{ \"endTime\": 1797494400, \"startTime\": 1797490800 }"
+      },
+      "description": "Scheduled maintenance time in UTC.",
+      "valueType": "STRING"
+    },
     "settings_about_url": {
       "defaultValue": {
         "value": "https://getkinshield.com/?utm_source=inapp"
@@ -40,6 +47,13 @@
         "value": "https://invite.getkinshield.com/"
       },
       "description": "App sharing URL and base URL for pairing links.",
+      "valueType": "STRING"
+    },
+    "webprotect_pause_minutes": {
+      "defaultValue": {
+        "value": "[1, 3]"
+      },
+      "description": "Duration for which WebProtect is paused, in minutes.",
       "valueType": "STRING"
     },
     "companion_qr_image": {
@@ -98,6 +112,13 @@
       "description": "High confidence threshold for input language detection.",
       "valueType": "NUMBER"
     },
+    "webprotect_off_notify_minutes": {
+      "defaultValue": {
+        "value": "2"
+      },
+      "description": "Time before the WebProtect off notification is shown, in minutes.",
+      "valueType": "NUMBER"
+    },
     "paywall_onboarding": {
       "defaultValue": {
         "value": "true"
@@ -118,36 +139,15 @@
       },
       "description": "Time before the floating button is automatically hidden.",
       "valueType": "NUMBER"
-    },
-    "webprotect_pause_minutes": {
-      "defaultValue": {
-        "value": "[1, 3]"
-      },
-      "description": "Duration for which WebProtect is paused, in minutes.",
-      "valueType": "STRING"
-    },
-    "webprotect_off_notify_minutes": {
-      "defaultValue": {
-        "value": "2"
-      },
-      "description": "Time before the WebProtect off notification is shown, in minutes.",
-      "valueType": "NUMBER"
-    },
-    "maintenance_time": {
-      "defaultValue": {
-        "value": "{}"
-      },
-      "description": "Scheduled maintenance time in UTC.",
-      "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "62",
-    "updateTime": "2026-12-17T06:26:39.848096Z",
+    "versionNumber": "64",
+    "updateTime": "2026-12-17T06:47:58.207916Z",
     "updateUser": {
-      "email": "firebase-adminsdk-fbsvc@kinshield-non-prod.iam.gserviceaccount.com"
+      "email": "khang.tm@getkinshield.com"
     },
-    "updateOrigin": "REST_API",
+    "updateOrigin": "CONSOLE",
     "updateType": "INCREMENTAL_UPDATE"
   }
 }
