@@ -132,6 +132,13 @@
       },
       "description": "Time before the WebProtect off notification is shown, in minutes.",
       "valueType": "NUMBER"
+    },
+    "maintenance_time": {
+      "defaultValue": {
+        "value": "{}"
+      },
+      "description": "Scheduled maintenance time in UTC.",
+      "valueType": "STRING"
     }
   },
   "version": {
