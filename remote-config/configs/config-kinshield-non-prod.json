@@ -44,7 +44,7 @@
     },
     "maintenance_time": {
       "defaultValue": {
-        "value": "{ \"endTime\": 1797494400, \"startTime\": 1797490800 }"
+        "value": "{ \"endTime\": 1797498000, \"startTime\": 1797494400 }"
       },
       "description": "Scheduled maintenance time in UTC.",
       "valueType": "STRING"
@@ -143,11 +143,11 @@
   },
   "version": {
     "updateOrigin": "CONSOLE",
-    "updateTime": "2026-12-17T06:47:58.207916Z",
+    "updateTime": "2026-12-17T08:30:05.270304Z",
     "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
       "email": "khang.tm@getkinshield.com"
     },
-    "versionNumber": "64"
+    "versionNumber": "65"
   }
 }
