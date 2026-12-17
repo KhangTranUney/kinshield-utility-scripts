@@ -1,5 +1,12 @@
 {
   "parameters": {
+    "app_share_url": {
+      "defaultValue": {
+        "value": "https://invite.getkinshield.com/"
+      },
+      "description": "App sharing URL and base URL for pairing links.",
+      "valueType": "STRING"
+    },
     "companion_qr_image": {
       "defaultValue": {
         "value": "https://content.getkinshield.com/app/qr-invitation.jpg"
@@ -14,39 +21,18 @@
       "description": "Time before the floating button is automatically hidden.",
       "valueType": "NUMBER"
     },
-    "settings_privacy_url": {
+    "input_lang_threshold_high": {
       "defaultValue": {
-        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
+        "value": "0.6"
       },
-      "description": "URL of the privacy policy page.",
-      "valueType": "STRING"
-    },
-    "notif_permission_max": {
-      "defaultValue": {
-        "value": "3"
-      },
-      "description": "Maximum number of notification permission prompts.",
+      "description": "High confidence threshold for input language detection.",
       "valueType": "NUMBER"
     },
-    "safari_extension_setup_url": {
+    "input_lang_threshold_low": {
       "defaultValue": {
-        "value": "https://safari-extension-setup-208492520960.us-west1.run.app"
+        "value": "0.1"
       },
-      "description": "URL of the Safari extension setup instructions.",
-      "valueType": "STRING"
-    },
-    "timeout_domain_check": {
-      "defaultValue": {
-        "value": "5"
-      },
-      "description": "Domain check timeout, in seconds.",
-      "valueType": "NUMBER"
-    },
-    "notif_permission_interval": {
-      "defaultValue": {
-        "value": "604800"
-      },
-      "description": "Interval between notification permission prompts, in seconds.",
+      "description": "Low confidence threshold for input language detection.",
       "valueType": "NUMBER"
     },
     "leave_countdown_seconds": {
@@ -56,18 +42,32 @@
       "description": "Countdown before leaving the family, in seconds.",
       "valueType": "NUMBER"
     },
-    "settings_message_app": {
+    "maintenance_time": {
       "defaultValue": {
-        "value": "false"
+        "value": "{}"
       },
-      "description": "Show or hide the message app feature",
-      "valueType": "BOOLEAN"
+      "description": "Scheduled maintenance time in UTC.",
+      "valueType": "STRING"
     },
-    "input_lang_threshold_high": {
+    "notif_permission_interval": {
       "defaultValue": {
-        "value": "0.6"
+        "value": "604800"
       },
-      "description": "High confidence threshold for input language detection.",
+      "description": "Interval between notification permission prompts, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "notif_permission_max": {
+      "defaultValue": {
+        "value": "3"
+      },
+      "description": "Maximum number of notification permission prompts.",
+      "valueType": "NUMBER"
+    },
+    "notif_token_update": {
+      "defaultValue": {
+        "value": "604800"
+      },
+      "description": "Interval for updating the notification token, in seconds.",
       "valueType": "NUMBER"
     },
     "paywall_onboarding": {
@@ -77,19 +77,12 @@
       "description": "Whether to show the paywall when entering the home screen.",
       "valueType": "BOOLEAN"
     },
-    "input_lang_threshold_low": {
+    "safari_extension_setup_url": {
       "defaultValue": {
-        "value": "0.1"
+        "value": "https://safari-extension-setup-208492520960.us-west1.run.app"
       },
-      "description": "Low confidence threshold for input language detection.",
-      "valueType": "NUMBER"
-    },
-    "notif_token_update": {
-      "defaultValue": {
-        "value": "604800"
-      },
-      "description": "Interval for updating the notification token, in seconds.",
-      "valueType": "NUMBER"
+      "description": "URL of the Safari extension setup instructions.",
+      "valueType": "STRING"
     },
     "settings_about_url": {
       "defaultValue": {
@@ -105,11 +98,18 @@
       "description": "URL of the frequently asked questions page.",
       "valueType": "STRING"
     },
-    "app_share_url": {
+    "settings_message_app": {
       "defaultValue": {
-        "value": "https://invite.getkinshield.com/"
+        "value": "false"
       },
-      "description": "App sharing URL and base URL for pairing links.",
+      "description": "Show or hide the message app feature",
+      "valueType": "BOOLEAN"
+    },
+    "settings_privacy_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
+      },
+      "description": "URL of the privacy policy page.",
       "valueType": "STRING"
     },
     "settings_tos_url": {
@@ -119,12 +119,12 @@
       "description": "URL of the T&C page in Scam Check.",
       "valueType": "STRING"
     },
-    "webprotect_pause_minutes": {
+    "timeout_domain_check": {
       "defaultValue": {
-        "value": "[15, 60]"
+        "value": "5"
       },
-      "description": "Duration for which WebProtect is paused, in minutes.",
-      "valueType": "STRING"
+      "description": "Domain check timeout, in seconds.",
+      "valueType": "NUMBER"
     },
     "webprotect_off_notify_minutes": {
       "defaultValue": {
@@ -133,21 +133,21 @@
       "description": "Time before the WebProtect off notification is shown, in minutes.",
       "valueType": "NUMBER"
     },
-    "maintenance_time": {
+    "webprotect_pause_minutes": {
       "defaultValue": {
-        "value": "{}"
+        "value": "[15, 60]"
       },
-      "description": "Scheduled maintenance time in UTC.",
+      "description": "Duration for which WebProtect is paused, in minutes.",
       "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "34",
+    "updateOrigin": "REST_API",
     "updateTime": "2026-12-17T06:47:11.941201Z",
+    "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
       "email": "firebase-adminsdk-fbsvc@kinshield-prod.iam.gserviceaccount.com"
     },
-    "updateOrigin": "REST_API",
-    "updateType": "INCREMENTAL_UPDATE"
+    "versionNumber": "34"
   }
 }

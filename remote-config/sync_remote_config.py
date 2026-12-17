@@ -53,7 +53,7 @@ def main() -> int:
         if not confirm_update(config_path):
             print("No local file was changed.")
             return 0
-        content = json.dumps(template, ensure_ascii=False, indent=2) + "\n"
+        content = json.dumps(template, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
         with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=config_path.parent, delete=False) as output:
             temporary_path = Path(output.name)
             try:

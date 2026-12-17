@@ -1,59 +1,10 @@
 {
   "parameters": {
-    "maintenance_time": {
-      "defaultValue": {
-        "value": "{ \"endTime\": 1797494400, \"startTime\": 1797490800 }"
-      },
-      "description": "Scheduled maintenance time in UTC.",
-      "valueType": "STRING"
-    },
-    "settings_about_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/?utm_source=inapp"
-      },
-      "description": "URL of the about page.",
-      "valueType": "STRING"
-    },
-    "settings_faq_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/?utm_source=inapp#faq"
-      },
-      "description": "URL of the frequently asked questions page.",
-      "valueType": "STRING"
-    },
-    "settings_privacy_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
-      },
-      "description": "URL of the privacy policy page.",
-      "valueType": "STRING"
-    },
-    "notif_token_update": {
-      "defaultValue": {
-        "value": "604800"
-      },
-      "description": "Interval for updating the notification token, in seconds.",
-      "valueType": "NUMBER"
-    },
-    "leave_countdown_seconds": {
-      "defaultValue": {
-        "value": "5"
-      },
-      "description": "Countdown before leaving the family, in seconds.",
-      "valueType": "NUMBER"
-    },
     "app_share_url": {
       "defaultValue": {
         "value": "https://invite.getkinshield.com/"
       },
       "description": "App sharing URL and base URL for pairing links.",
-      "valueType": "STRING"
-    },
-    "webprotect_pause_minutes": {
-      "defaultValue": {
-        "value": "[1, 3]"
-      },
-      "description": "Duration for which WebProtect is paused, in minutes.",
       "valueType": "STRING"
     },
     "companion_qr_image": {
@@ -63,46 +14,11 @@
       "description": "URL of the QR code image for the companion app.",
       "valueType": "STRING"
     },
-    "input_lang_threshold_low": {
+    "floating_button_hide_duration": {
       "defaultValue": {
-        "value": "0.1"
+        "value": "3600"
       },
-      "description": "Low confidence threshold for input language detection.",
-      "valueType": "NUMBER"
-    },
-    "notif_permission_max": {
-      "defaultValue": {
-        "value": "3"
-      },
-      "description": "Maximum number of notification permission prompts.",
-      "valueType": "NUMBER"
-    },
-    "notif_permission_interval": {
-      "defaultValue": {
-        "value": "604800"
-      },
-      "description": "Interval between notification permission prompts, in seconds.",
-      "valueType": "NUMBER"
-    },
-    "settings_tos_url": {
-      "defaultValue": {
-        "value": "https://getkinshield.com/tos?utm_source=inapp"
-      },
-      "description": "URL of the T&C page in Scam Check.",
-      "valueType": "STRING"
-    },
-    "settings_message_app": {
-      "defaultValue": {
-        "value": "true"
-      },
-      "description": "Show or hide the message app feature",
-      "valueType": "BOOLEAN"
-    },
-    "timeout_domain_check": {
-      "defaultValue": {
-        "value": "5"
-      },
-      "description": "Domain check timeout, in seconds.",
+      "description": "Time before the floating button is automatically hidden.",
       "valueType": "NUMBER"
     },
     "input_lang_threshold_high": {
@@ -112,11 +28,46 @@
       "description": "High confidence threshold for input language detection.",
       "valueType": "NUMBER"
     },
-    "webprotect_off_notify_minutes": {
+    "input_lang_threshold_low": {
       "defaultValue": {
-        "value": "2"
+        "value": "0.1"
       },
-      "description": "Time before the WebProtect off notification is shown, in minutes.",
+      "description": "Low confidence threshold for input language detection.",
+      "valueType": "NUMBER"
+    },
+    "leave_countdown_seconds": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Countdown before leaving the family, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "maintenance_time": {
+      "defaultValue": {
+        "value": "{ \"endTime\": 1797494400, \"startTime\": 1797490800 }"
+      },
+      "description": "Scheduled maintenance time in UTC.",
+      "valueType": "STRING"
+    },
+    "notif_permission_interval": {
+      "defaultValue": {
+        "value": "604800"
+      },
+      "description": "Interval between notification permission prompts, in seconds.",
+      "valueType": "NUMBER"
+    },
+    "notif_permission_max": {
+      "defaultValue": {
+        "value": "3"
+      },
+      "description": "Maximum number of notification permission prompts.",
+      "valueType": "NUMBER"
+    },
+    "notif_token_update": {
+      "defaultValue": {
+        "value": "604800"
+      },
+      "description": "Interval for updating the notification token, in seconds.",
       "valueType": "NUMBER"
     },
     "paywall_onboarding": {
@@ -133,21 +84,70 @@
       "description": "URL of the Safari extension setup instructions.",
       "valueType": "STRING"
     },
-    "floating_button_hide_duration": {
+    "settings_about_url": {
       "defaultValue": {
-        "value": "3600"
+        "value": "https://getkinshield.com/?utm_source=inapp"
       },
-      "description": "Time before the floating button is automatically hidden.",
+      "description": "URL of the about page.",
+      "valueType": "STRING"
+    },
+    "settings_faq_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/?utm_source=inapp#faq"
+      },
+      "description": "URL of the frequently asked questions page.",
+      "valueType": "STRING"
+    },
+    "settings_message_app": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Show or hide the message app feature",
+      "valueType": "BOOLEAN"
+    },
+    "settings_privacy_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/privacy-policy?utm_source=inapp"
+      },
+      "description": "URL of the privacy policy page.",
+      "valueType": "STRING"
+    },
+    "settings_tos_url": {
+      "defaultValue": {
+        "value": "https://getkinshield.com/tos?utm_source=inapp"
+      },
+      "description": "URL of the T&C page in Scam Check.",
+      "valueType": "STRING"
+    },
+    "timeout_domain_check": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Domain check timeout, in seconds.",
       "valueType": "NUMBER"
+    },
+    "webprotect_off_notify_minutes": {
+      "defaultValue": {
+        "value": "2"
+      },
+      "description": "Time before the WebProtect off notification is shown, in minutes.",
+      "valueType": "NUMBER"
+    },
+    "webprotect_pause_minutes": {
+      "defaultValue": {
+        "value": "[1, 3]"
+      },
+      "description": "Duration for which WebProtect is paused, in minutes.",
+      "valueType": "STRING"
     }
   },
   "version": {
-    "versionNumber": "64",
+    "updateOrigin": "CONSOLE",
     "updateTime": "2026-12-17T06:47:58.207916Z",
+    "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
       "email": "khang.tm@getkinshield.com"
     },
-    "updateOrigin": "CONSOLE",
-    "updateType": "INCREMENTAL_UPDATE"
+    "versionNumber": "64"
   }
 }
