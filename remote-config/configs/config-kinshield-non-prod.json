@@ -131,7 +131,7 @@
         "value": "2"
       },
       "description": "Duration for which WebProtect can proceed anyway, in minutes.",
-      "valueType": "STRING"
+      "valueType": "NUMBER"
     },
     "webprotect_off_notify_minutes": {
       "defaultValue": {
@@ -149,12 +149,12 @@
     }
   },
   "version": {
-    "updateOrigin": "REST_API",
-    "updateTime": "2026-12-18T02:48:29.247952Z",
+    "updateOrigin": "CONSOLE",
+    "updateTime": "2026-12-18T07:39:34.335595Z",
     "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
-      "email": "firebase-adminsdk-fbsvc@kinshield-non-prod.iam.gserviceaccount.com"
+      "email": "khang.tm@getkinshield.com"
     },
-    "versionNumber": "67"
+    "versionNumber": "68"
   }
 }

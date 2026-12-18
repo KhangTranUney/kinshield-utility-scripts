@@ -72,7 +72,7 @@
     },
     "paywall_onboarding": {
       "defaultValue": {
-        "value": "true"
+        "value": "false"
       },
       "description": "Whether to show the paywall when entering the home screen.",
       "valueType": "BOOLEAN"
@@ -131,7 +131,7 @@
         "value": "10"
       },
       "description": "Duration for which WebProtect can proceed anyway, in minutes.",
-      "valueType": "STRING"
+      "valueType": "NUMBER"
     },
     "webprotect_off_notify_minutes": {
       "defaultValue": {
@@ -149,12 +149,12 @@
     }
   },
   "version": {
-    "updateOrigin": "REST_API",
-    "updateTime": "2026-12-18T02:48:38.789150Z",
+    "updateOrigin": "CONSOLE",
+    "updateTime": "2026-12-18T07:40:37.376648Z",
     "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
-      "email": "firebase-adminsdk-fbsvc@kinshield-prod.iam.gserviceaccount.com"
+      "email": "khang.tm@getkinshield.com"
     },
-    "versionNumber": "35"
+    "versionNumber": "37"
   }
 }
