@@ -44,7 +44,7 @@
     },
     "maintenance_time": {
       "defaultValue": {
-        "value": "{ \"endTime\": 1797498000, \"startTime\": 1797494400 }"
+        "value": "{ \"endTime\": 1797496200, \"startTime\": 1797494400 }"
       },
       "description": "Scheduled maintenance time in UTC.",
       "valueType": "STRING"
@@ -126,6 +126,13 @@
       "description": "Domain check timeout, in seconds.",
       "valueType": "NUMBER"
     },
+    "webprotect_allow_minutes": {
+      "defaultValue": {
+        "value": "2"
+      },
+      "description": "Duration for which WebProtect can proceed anyway, in minutes.",
+      "valueType": "STRING"
+    },
     "webprotect_off_notify_minutes": {
       "defaultValue": {
         "value": "2"
@@ -142,12 +149,12 @@
     }
   },
   "version": {
-    "updateOrigin": "CONSOLE",
-    "updateTime": "2026-12-17T08:30:05.270304Z",
+    "updateOrigin": "REST_API",
+    "updateTime": "2026-12-18T02:48:29.247952Z",
     "updateType": "INCREMENTAL_UPDATE",
     "updateUser": {
-      "email": "khang.tm@getkinshield.com"
+      "email": "firebase-adminsdk-fbsvc@kinshield-non-prod.iam.gserviceaccount.com"
     },
-    "versionNumber": "65"
+    "versionNumber": "67"
   }
 }
